@@ -1,0 +1,87 @@
+.task-item {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 8px 0;
+	border-bottom: 1px solid #eee;
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.task-title-wrapper {
+	position: relative;
+	flex-grow: 1;
+	min-width: 0;
+}
+
+.task-title {
+	flex-grow: 1;
+	min-width: 0;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	font-size: 16px;
+	margin: 0;
+	color: white;
+	cursor: pointer;
+}
+
+.strike-line {
+	position: absolute;
+	top: 50%;
+	left: 0;
+	height: 2px;
+	width: 100%;
+	background-color: white;
+	transform-origin: left;
+	z-index: 0;
+	pointer-events: none;
+}
+
+.button-group {
+	display: flex;
+	gap: 8px;
+}
+
+.button-group button {
+	width: 30px;
+	height: 30px;
+	padding: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: transparent;
+	border: none;
+	cursor: pointer;
+}
+
+
+.edit-form {
+	flex-grow: 1;
+	display: flex;
+	gap: 8px;
+	align-items: center;
+}
+
+.edit-form input {
+	flex-grow: 1;
+	min-width: 0;
+	height: 30px;
+	padding: 4px 8px;
+	font-size: 16px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+}
+
+.edit-form button {
+	width: 30px;
+	height: 30px;
+	padding: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: transparent;
+	border: none;
+	cursor: pointer;
+}
